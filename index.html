@@ -31,7 +31,7 @@
         <p>
           <label for="ngay-tap">Ngày tập</label>
           <input type="date" name="ngay_tap" id="ngay-tap" required>
-          </p>
+        </p>
         <p>
           <label for="ca-tap">Ca tập</label>
           <select name="ca_tap" id="ca-tap">
@@ -44,15 +44,13 @@
           <label for="so-nguoi">Số người</label>
           <input type="number" name="so_nguoi" id="so-nguoi" min="1" max="6" value="1" required>
         </p>
-        <p>
-          <fieldset>
-            <legend>Cần mượn</legend>
-            <input type="checkbox" name="can_muon" id="dan-phim" value="dan_phim">
-            <label for="dan-phim">Đàn phím</label>
-            <input type="checkbox" name="can_muon" id="bo-trong" value="bo_trong">
-            <label for="bo-trong">Bộ trống</label>
-          </fieldset>
-        </p>
+        <fieldset>
+          <legend>Cần mượn</legend>
+          <input type="checkbox" name="can_muon" id="dan-phim" value="dan_phim">
+          <label for="dan-phim">Đàn phím</label>
+          <input type="checkbox" name="can_muon" id="bo-trong" value="bo_trong">
+          <label for="bo-trong">Bộ trống</label>
+        </fieldset>
         <button type="submit">Gửi đặt lịch</button>
         <button type="reset">Nhập lại</button>
       </form>
